@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <div>
+        <label><b>Full Name</b></label>
+        <br>
+        <label for="First name">First name</label>
+        <input type="text" name="Name" id="First name" placeholder="Enter your first name" required>
+        <label for="Last name">Last name</label>
+        <input type="text" name="Name" id="Last name" placeholder="Enter your last name" required>
+    </div>
+    <br>
+    <div>
+        <label><b>Email</b></label>
+        <input type="email" name="email" placeholder="Enter tour email" required>
+    </div>
+    <br>
+    <div>
+        <label><b>Phone Number</b></label>
+        <input type="number" name="number" placeholder="Enter your phone number" required>
+    </div>
+    <br>
+    <div>
+        <label><b>Region</b></label>
+        <select name="Region">
+        <option value="Bangladesh">Bangladesh</option>
+        <option value="America">America</option>
+        <option value="India">India</option>
+        </select>
+    </div>
+    <br>
+    <div>
+        <form action="/submit" method="post">
+            <label><b>Type of Business</b></label>
+            <input type="radio" name="Business" id="Technology" value="Technology">
+            <label for="Technology">Technology</label>
+            <input type="radio" name="Business" id="Foods" value="Foods">
+            <label for="Foods">Food</label>
+            <input type="radio" name="Business" id="Beauty" value="Beauty">
+            <label for="Beauty">Beauty</label>
+            <input type="radio" name="Business" id="Finance" value="Finance">
+            <label for="Finance">Finance</label>
+        </form>
+
+    </div>
+    <br>
+    <div>
+        <form action="/submit" method="post">
+            <label><b>Type of Website You Need</b></label>
+            <input type="radio" name="Website" id="Personal" value="Personal">
+            <label for="Personal">Personal</label>
+            <input type="radio" name="Website" id="Educational" value="Educational">
+            <label for="Educational">Educational</label>
+            <input type="radio" name="Website" id="Sport" value="Sport">
+            <label for="Sport">Sport</label>
+            <input type="radio" name="Website" id="Food" value="Food">
+            <label for="Food">Food</label>
+            <input type="radio" name="Website" id="Local Business" value="Local Business">
+            <label for="Local Business">Local Business</label>
+            <input type="radio" name="Website" id="Small Business" value="Small Business">
+            <label for="Small Business">Small Business</label>
+            <input type="radio" name="Website" id="Medium Business" value="Medium Business">
+            <label for="Medium Business">Medium Business</label>
+        </form>
+    </div>
+    <br>
+    <div>
+        <form action="/submit" method="post">
+            <label><b>Nabigation Bar Item</b></label>
+            <input type="checkbox" name="Bar" value="About">
+            <label for="About">About</label>
+            <input type="checkbox" name="Bar" value="FAQ">
+            <label for="FAQ">FAQ</label>
+            <input type="checkbox" name="Bar" value="User Guide">
+            <label for="User Guide">User Guide</label>
+            <input type="checkbox" name="Bar" value="Forum">
+            <label for="Forum">Forum</label>
+            <input type="checkbox" name="Bar" value="Blog">
+            <label for="Blog">Blog</label>
+            <input type="checkbox" name="Bar" value="Pricing">
+            <label for="Pricing">Pricing</label>
+        </form>
+    </div>
+    <br>
+    <div>
+        <label><b>More Items</b></label>
+        <textarea name="comment" rows="1" cols="50"></textarea>
+    </div>
+    <br>
+    <div>
+        <form action="/submit" method="post">
+            <label><b>Additional Services</b></label>
+            <input type="checkbox" name="Services" value="Banner Design">
+            <label for="Banner Design">Banner Design</label>
+            <input type="checkbox" name="Services" value="SEO">
+            <label for="SEO">SEO</label>
+            <input type="checkbox" name="Services" value="Landing Page Design">
+            <label for="Landing Page Design">Landing Page Design</label>
+            <input type="checkbox" name="Services" value="Video">
+            <label for="Video">Video</label>
+            <input type="checkbox" name="Services" value="Analytics">
+            <label for="Analytics">Analytics</label>
+            <input type="checkbox" name="Services" value="Advertise Management">
+            <label for="Advertise Management">Advertise Management</label>
+        </form>
+    </div>
+    <br>
+    <div>
+        <label><b>Additional Comments</b></label>
+        <br>
+        <textarea name="comments" rows="5" cols="50"></textarea>
+    </div>
+    <br>
+    <input type="submit" value="submit">
+</body>
+
+</html>
